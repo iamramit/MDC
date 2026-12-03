@@ -3,7 +3,7 @@
 <section class="daytrip-story" style="--daytrip-ink: {{ section.settings.brand_color }}; --daytrip-paper: {{ section.settings.fact_color }}; --daytrip-footer-ink: {{ section.settings.footer_text_color }}">
   <div class="daytrip-intro">
     <div class="daytrip-intro__photo">
-      <img src="{{ section.settings.intro_image | asset_url }}" alt="{{ section.settings.intro_alt | escape }}" loading="lazy" width="1200" height="1500">
+      <img src="{{ section.settings.intro_image | asset_url }}" alt="{{ section.settings.intro_alt | escape }}" loading="lazy" width="1992" height="2200">
     </div>
     <div class="daytrip-intro__copy">
       <div class="daytrip-intro__description">{{ section.settings.description }}</div>
@@ -27,7 +27,8 @@
       {% for block in section.blocks %}
         {% if block.type == 'recipe' %}
           <article class="daytrip-recipe" {{ block.shopify_attributes }}>
-            <img class="daytrip-recipe__title" src="{{ block.settings.title_image | asset_url }}" alt="{{ block.settings.title | escape }}" loading="lazy" width="1600" height="190">
+            <h3 class="daytrip-sr-only">{{ block.settings.title | escape }}</h3>
+            <img class="daytrip-recipe__title" src="{{ block.settings.title_image | asset_url }}" alt="" aria-hidden="true" loading="lazy">
             <div class="daytrip-recipe__ingredients">{{ block.settings.ingredients }}</div>
             <div class="daytrip-recipe__method">{{ block.settings.method }}</div>
           </article>
