@@ -264,7 +264,7 @@
 
   <body
     id="{{ page_title | handle }}"
-    class="{% if customer %}customer-logged-in {% endif %}template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}"
+    class="{% if customer %}customer-logged-in {% endif %}template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}{% if template.suffix contains 'daytrip-' %} template-daytrip{% endif %}"
     data-anim-load="{{ settings.anim_load }}"
     data-anim-interval-style="{{ settings.anim_interval_style }}"
     data-anim-zoom="{{ settings.anim_zoom }}"

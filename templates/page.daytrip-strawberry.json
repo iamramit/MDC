@@ -33,10 +33,10 @@
         "recipe_3": {
           "type": "recipe",
           "settings": {
-            "title": "Strawberry Soda",
+            "title": "Strawberry Daiquiri",
             "title_image": "daytrip-strawberry-recipe3.png",
-            "ingredients": "<p>2 parts Daytrip Strawberry<br>2 parts soda water</p>",
-            "method": "<p>Pour over ice, mix, garnish and enjoy. Top with heavy cream for an Italian soda or Prosecco for a spritz.</p>"
+            "ingredients": "<p>1.5 oz Strawberry Daytrip<br>0.5 oz rum<br>1 oz Simply Limeade</p>",
+            "method": "<p>Combine all ingredients in a shaker tin with ice. Shake and strain into a coupe glass. Garnish with a strawberry.</p>"
           }
         }
       },
