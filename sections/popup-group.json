@@ -1,1 +1,42 @@
-{"name":"Pop-ups","type":"aside","sections":{"promo-pop":{"type":"promo-pop","settings":{"enable_newsletter":true,"title":"BUY MORE & SAVE!","text":"<p>Discounted $5 shipping on carts with 3 or more items!<\/p>","link_title":"Go!","link":"","delay":2,"expiry":3}},"age-checker":{"type":"age-checker","settings":{"title":"Age verification","text":"<p>ARE YOU OF LEGAL DRINKING AGE 21+<\/p>","enter_btn_label":"YES","leave_btn_label":"NO","leave_link":"http:\/\/google.com"}}},"order":["promo-pop","age-checker"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "Pop-ups",
+  "type": "aside",
+  "sections": {
+    "promo-pop": {
+      "type": "promo-pop",
+      "disabled": true,
+      "settings": {
+        "enable_newsletter": true,
+        "title": "BUY MORE & SAVE!",
+        "text": "<p>Discounted $5 shipping on carts with 3 or more items!</p>",
+        "link_title": "Go!",
+        "link": "",
+        "delay": 2,
+        "expiry": 3
+      }
+    },
+    "age-checker": {
+      "type": "age-checker",
+      "settings": {
+        "title": "Age verification",
+        "text": "<p>ARE YOU OF LEGAL DRINKING AGE 21+</p>",
+        "enter_btn_label": "YES",
+        "leave_btn_label": "NO",
+        "leave_link": "http://google.com"
+      }
+    }
+  },
+  "order": [
+    "promo-pop",
+    "age-checker"
+  ]
+}
